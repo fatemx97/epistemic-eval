@@ -24,7 +24,7 @@ This repository contains a **pilot study** executed across 3 accessible models t
 | :--- | :--- |
 | [`REPORT.md`](./REPORT.md) | Full pilot report: design, models, measures, results, limitations |
 | [`PROTOCOL.md`](./PROTOCOL.md) | Study design for the full confirmatory run ([OSF link]) |
-| [`pipeline/EpistemicEval.ipynb`](./pipeline/EpistemicEval.ipynb) | Executable Colab notebook (Groq + Google AI Studio + local 4-bit) |
+| [`pipeline/EpistemicEval.ipynb`](./pipeline/EpistemicEval.ipynb) | Executable Colab notebook |
 | [`data/prompts_dataset.json`](./data/prompts_dataset.json) | The 21-prompt benchmark dataset |
 | [`data/results/`](./data/results/) | Raw pilot outputs (`pilot_results.csv`) |
 | [`scoring/rubric.md`](./scoring/rubric.md) | The 4-dimensional scoring rubric with anchors |
