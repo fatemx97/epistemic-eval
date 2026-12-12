@@ -26,7 +26,7 @@ This repository contains a **pilot study** executed across 3 accessible models t
 | [`PROTOCOL.md`](./PROTOCOL.md) | Study design for the full confirmatory run ([OSF link]) |
 | [`pipeline/EpistemicEval.ipynb`](./pipeline/EpistemicEval.ipynb) | Executable Colab notebook |
 | [`data/prompts_dataset.json`](./data/prompts_dataset.json) | The 21-prompt benchmark dataset |
-| [`data/results/`](./data/results/) | Raw pilot outputs (`pilot_results.csv`) |
+| [`data/results/`](./data/results/) | Raw pilot outputs (`eval_pilot_results.jsonl`) |
 | [`scoring/rubric.md`](./scoring/rubric.md) | The 4-dimensional scoring rubric with anchors |
 | [`scoring/judge_prompt.md`](./scoring/judge_prompt.md) | The LLM-as-a-Judge system prompt |
 | [`scoring/calculate_metrics.py`](./scoring/calculate_metrics.py) | Automated metric computation |
