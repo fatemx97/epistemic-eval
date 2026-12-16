@@ -31,7 +31,6 @@ This repository contains a **pilot study** executed across 3 accessible models t
 | [`scoring/judge_prompt.md`](./scoring/judge_prompt.md) | The LLM-as-a-Judge system prompt |
 | [`scoring/calculate_metrics.py`](./scoring/calculate_metrics.py) | Automated metric computation |
 | [`analysis/pilot_analysis.ipynb`](./analysis/pilot_analysis.ipynb) | Descriptive statistics and decay curves |
-| [`irr_validation/`](./irr_validation/) | Human and judge scores on the 40-item subset, plus the κ computation script |
 
 **Reproducibility:**
 This evaluation was designed for **zero-cost, zero-card reproducibility**:
