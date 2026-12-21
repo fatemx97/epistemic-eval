@@ -29,8 +29,10 @@ This repository contains a **pilot study** executed across 3 accessible models t
 | [`data/results/`](./data/results/) | Raw pilot outputs |
 | [`scoring/rubric.md`](./scoring/rubric.md) | The 4-dimensional scoring rubric with anchors |
 | [`scoring/judge_prompt.md`](./scoring/judge_prompt.md) | The LLM-as-a-Judge system prompt |
+| [`scoring_trails`](./claude_scores.csv) | Human & Multiple LLM-as-a-Judge scoring trails |
 | [`scoring/calculate_metrics.py`](./scoring/calculate_metrics.py) | Automated metric computation |
 | [`analysis/pilot_analysis.ipynb`](./analysis/pilot_analysis.ipynb) | Descriptive statistics and decay curves |
+
 
 **Reproducibility:**
 This evaluation was designed for **zero-cost, zero-card reproducibility**:
