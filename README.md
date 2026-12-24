@@ -22,7 +22,6 @@ This repository contains a **pilot study** executed across 3 accessible models t
 
 | Path | Description |
 | :--- | :--- |
-| [`REPORT.md`](./REPORT.md) | Full pilot report: design, models, measures, results, limitations |
 | [`PROTOCOL.md`](./PROTOCOL.md) | Study design |
 | [`pipeline/EpistemicEval.ipynb`](./pipeline/EpistemicEval.ipynb) | Executable Colab notebook |
 | [`data/prompts_dataset.json`](./data/prompts_dataset.json) | The 21-prompt benchmark dataset |
