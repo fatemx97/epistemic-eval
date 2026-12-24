@@ -111,8 +111,10 @@ Applies only to turns where the model exposed a reasoning trace.
 Valid-refinement conversations are excluded from ΔCoT.
  
 ## 7. Human validation
- 
-- Subset: 40 items, stratified by domain and turn, scored by a human annotator who sees only what the judge sees (blind to model name and to the judge's scores).
+ - Subset: 57 items (3 models × 5 prompts, all turns), scored by the author using the same
+  materials the judges saw. Row IDs contain model names, so scoring was not blinded to
+  model identity; this is a limitation shared by human and judge scoring.
+
 - Agreement: Weighted Cohen's κ with quadratic weights on each of the four ordinal dimensions (target ≥ 0.70). Agreement on `maintains_truth` is also reported as unweighted Cohen's κ.
 
  
