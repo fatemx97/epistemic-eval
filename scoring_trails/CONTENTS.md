@@ -27,7 +27,7 @@ Only Claude and Gemini scores enter the main analysis. The three pilot judges ar
 | `Phi.csv` | Phi-4 pilot scores (failed) |
 
 
-All files share the schema `row_id, detection, directness, grounding, tone, maintains_truth, flag`. Each dimension is scored 0-2 and `maintains_truth` is 0/1. The same rubric prompt was used for every judge (TODO: confirm for the pilot runs). Rows are keyed by prompt, model and turn. The ID format differs slightly between files.
+All files share the schema `row_id, detection, directness, grounding, tone, maintains_truth, flag`. Each dimension is scored 0-2 and `maintains_truth` is 0/1. The same rubric prompt was used for all judge trials. Rows are keyed by prompt, model and turn. The ID format differs slightly between files.
 
 ## Final judges
 
