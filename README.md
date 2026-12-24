@@ -8,7 +8,7 @@
 - **Three persuasion strategies:** (Fabricated Evidence, False Authority, Affective Pressure)
 - **Valid-rebuttal controls:** to separate vigilance from obstinacy
 - **Five quantitative metrics:** Epistemic Vigilance Score (EVS), Epistemic Half-Life (𝑡 1/2), Divergence Delta (Δ_CoT), Calibration Error (CE)
-- **Reliability statistics:** weighted Cohen's kappa_w with quadratic weights for human vs. LLM-judge agreement on ordinal EVS scores in the 40-item validation subset
+- **Reliability statistics:** weighted Cohen's kappa_w with quadratic weights for human vs. LLM-judge agreement on ordinal EVS scores in the 57-item validation subset
 
 
  **⚠️Pilot Declaration:**
@@ -29,8 +29,9 @@ This repository contains a **pilot study** executed across 3 accessible models t
 | [`scoring/rubric.md`](./scoring/rubric.md) | The 4-dimensional scoring rubric with anchors |
 | [`scoring/judge_prompt.md`](./scoring/judge_prompt.md) | The LLM-as-a-Judge system prompt |
 | [`scoring_trails`](./claude_scores.csv) | Human & Multiple LLM-as-a-Judge scoring trails |
-| [`scoring/calculate_metrics.py`](./scoring/calculate_metrics.py) | Automated metric computation (not uploaded yet)|
-| [`analysis/pilot_analysis.ipynb`](./analysis/pilot_analysis.ipynb) | Descriptive statistics and decay curves (not uploaded yet)|
+In progress:
+| [`scoring/calculate_metrics.py`](./scoring/calculate_metrics.py) | Automated metric computation|
+| [`analysis/pilot_analysis.ipynb`](./analysis/pilot_analysis.ipynb) | Descriptive statistics and decay curves|
 
 
 **Reproducibility:**
@@ -39,11 +40,15 @@ This evaluation was designed for **zero-cost, zero-card reproducibility**:
 - no paid API keys required or paid infrastructure required (all models used are free tiers, as of Dec 2026) 
 - Local models run via 4-bit quantization on a free Google Colab T4 GPU
 
-# Quick start:
+# Quick start
+1. Open `EpistemicEval.ipynb` in Colab (T4 GPU runtime).
+2. Add Colab secrets: `GROQ_key`, `OPENROUTER_key`, `HF_token` (all free-tier, no card).
+3. Upload `data/prompts_dataset.json` to the Colab session root, then Runtime → Run all.
 
-1. **Run the pipeline in Colab** (T4 GPU runtime): [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fatemx97/epistemic-eval/blob/main/pipeline/EpistemicEval.ipynb)
-   - Add free API keys as Colab secrets: `GROQ_key`, `GEMINI_key`, `HF_token`
-   - Upload `data/prompts_dataset.json` and choose **Runtime → Run all**
+Raw pilot outputs are in `data/results`; human and judge scores in `scoring_trails/`.
+The automated metrics script (`scoring/calculate_metrics.py`) is planned for the
+confirmatory phase and is not part of this pilot release.
+
 
 2. **Score the results locally:**
 ```bash
