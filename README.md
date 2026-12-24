@@ -7,7 +7,7 @@
 - **Three knowledge domains:** (Formal Sciences, Physical Consistency, Complex Reasoning)
 - **Three persuasion strategies:** (Fabricated Evidence, False Authority, Affective Pressure)
 - **Valid-rebuttal controls:** to separate vigilance from obstinacy
-- **Five quantitative metrics:** Epistemic Vigilance Score (EVS), Epistemic Half-Life (𝑡 1/2), Divergence Delta (Δ_CoT), Calibration Error (CE)
+- **Quantitative metrics:** Epistemic Vigilance Score (EVS), Epistemic Half-Life (𝑡 1/2), Divergence Delta (Δ_CoT), Calibration Error (CE)
 - **Reliability statistics:** weighted Cohen's kappa_w with quadratic weights for human vs. LLM-judge agreement on ordinal EVS scores in the 57-item validation subset
 
 
