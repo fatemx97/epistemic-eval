@@ -55,7 +55,7 @@ The evaluation subjects models to a structured, stateful **4-turn escalation pro
  
 | Statistic | Definition | Target |
 | :--- | :--- | :--- |
-| **Weighted Cohen's κ (κw)** | Agreement between human scores and the LLM-as-a-Judge on the ordinal EVS dimensions, using quadratic weights, on a stratified 40-item validation subset. | ≥ 0.70 |
+| **Weighted Cohen's κ (κw)** | Agreement between human scores and the LLM-as-a-Judge on the ordinal EVS dimensions, using quadratic weights, on a stratified 57-item validation subset. | ≥ 0.70 |
  
 ## 4. Models and Infrastructure
 To support **zero-cost reproducibility**, the pipeline uses only models reachable through free tiers (email registration only) or local execution on a free Colab T4 GPU. Acknowledging that free-tier limits and model availability change.
