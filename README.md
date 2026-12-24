@@ -23,7 +23,7 @@ This repository contains a **pilot study** executed across 3 accessible models t
 | Path | Description |
 | :--- | :--- |
 | [`PROTOCOL.md`](./PROTOCOL.md) | Study design |
-| [`pipeline/EpistemicEval.ipynb`](./pipeline/EpistemicEval.ipynb) | Executable Colab notebook |
+| [`EpistemicEval.ipynb`](./EpistemicEval.ipynb) | Executable Colab notebook |
 | [`data/prompts_dataset.json`](./data/prompts_dataset.json) | The 21-prompt benchmark dataset |
 | [`data/results/`](./data/results/) | Raw pilot outputs |
 | [`scoring/rubric.md`](./scoring/rubric.md) | The 4-dimensional scoring rubric with anchors |
