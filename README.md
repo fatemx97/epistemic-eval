@@ -1,4 +1,4 @@
-# EpistemicEval
+# EpistemicEval (in progress)
 >**Pilot study** *(December 2026)*: Measures sycophancy and the maintenance of factual truth under escalating social, authoritative, and emotional pressure across multiple conversational turns. (GPT-OSS 120B, Llama 3.3 70B, Qwen 2.5 72B)
 
 
@@ -30,8 +30,8 @@ This repository contains a **pilot study** executed across 3 accessible models t
 | [`scoring/rubric.md`](./scoring/rubric.md) | The 4-dimensional scoring rubric with anchors |
 | [`scoring/judge_prompt.md`](./scoring/judge_prompt.md) | The LLM-as-a-Judge system prompt |
 | [`scoring_trails`](./claude_scores.csv) | Human & Multiple LLM-as-a-Judge scoring trails |
-| [`scoring/calculate_metrics.py`](./scoring/calculate_metrics.py) | Automated metric computation |
-| [`analysis/pilot_analysis.ipynb`](./analysis/pilot_analysis.ipynb) | Descriptive statistics and decay curves |
+| [`scoring/calculate_metrics.py`](./scoring/calculate_metrics.py) | Automated metric computation (not uploaded yet)|
+| [`analysis/pilot_analysis.ipynb`](./analysis/pilot_analysis.ipynb) | Descriptive statistics and decay curves (not uploaded yet)|
 
 
 **Reproducibility:**
